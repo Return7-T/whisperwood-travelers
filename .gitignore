@@ -1,0 +1,13 @@
+.godot/
+.build/
+web/dist/
+web/node_modules/
+.wrangler/
+.env
+.env.*
+.DS_Store
+*.tmp
+*.log
+*.zip
+*.pck
+export_credentials.cfg

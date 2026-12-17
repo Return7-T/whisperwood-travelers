@@ -1,0 +1,41 @@
+{
+  "label": "遭遇 · 冻溪东岸",
+  "monsters": [
+    {
+      "id": "snow_hare_patrol",
+      "name": "飞雪兔",
+      "tier": "wild",
+      "texture": "res://assets/monsters/snow_trail/mon_snowshoe_hare_battle.png",
+      "patrol_texture": "res://assets/monsters/snow_trail/mon_snowshoe_hare_walk.png",
+      "patrol_frames": 4,
+      "pixel_size": 0.021,
+      "hover_amp": 0,
+      "max_hp": 870,
+      "shield": 2,
+      "atk": 83,
+      "spd": 161,
+      "weaknesses": [
+        "slash",
+        "tide"
+      ],
+      "skills": [
+        {
+          "name": "回雪飞踢",
+          "power": 0.98,
+          "target": "single",
+          "vfx": "claw_slash",
+          "melee": true
+        },
+        {
+          "name": "雪屑扫尾",
+          "power": 0.53,
+          "target": "all",
+          "vfx": "tide_wave",
+          "melee": false
+        }
+      ],
+      "gold": 95,
+      "xp": 82
+    }
+  ]
+}

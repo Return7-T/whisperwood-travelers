@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="96" viewBox="0 0 128 96" shape-rendering="crispEdges">
+<!-- Original rime wolf pixel silhouette, facing left. No source game assets. -->
+<path fill="#142331" d="M10 59h5v-7h9v-7h6v-7h-1V23h5v4h6v7h7V19h6v5h7v9h8v-4h8v3h15v5h13v1h5v-7h5v-8h6v5h5v11h-4v13h-6v11h-8v9h4v13h-5v7h-19v-5h-4V75h-8v8h-6v9H51v-5h5V72h-6v6h-5v12H28v-5h5V73h-5v-4H13v-4h-3z"/>
+<path fill="#3d5163" d="M15 59h8v-7h7v-6h7V28h5v8h9V24h4v7h10v7h11v-3h13v5h12v5h6v-5h8v-9h6v10h-5v12h-5v8h-8v13h4v12H94v-7h-4V67h-8v10h-7v9H59v-4h4V68h-9v4h-9v13H33v-5h5V67h-9v-4H16z"/>
+<path fill="#678293" d="M21 57h9v-7h10v-8h-4v-9h5v7h10v-9h7v5h8v7h8v-4h13v4h13v6h8v-5h8v-8h3v7h-3v10h-8v6h-9v13h4v7h-9v-9h-5v-8H78v8H67v10h-6V67H49v3h-9v10h-4V66h-7v-6h-8z"/>
+<path fill="#90a6aa" d="M31 49h10v-9h9v4h12v-5h9v6h11v-4h9v5h9v8h-5v6H81v-5H67v10H55v-5h-8v5H33v-5h-9v-4h7zM108 42h6v-7h4v7h-3v8h-6v4h-4v-8zM97 72h5v8h-6zM62 72h5v7h-5z"/>
+<path fill="#b9cccc" d="M36 50h10v-8h7v7h7v-5h9v5h11v-4h8v4h10v5h-8v2H76v-4h-9v7h-9v4H47v-6H35zM54 32h4v6h-4zM115 37h3v6h-3z"/>
+<path fill="#e0ece4" d="M45 50h8v-4h4v8h-9v3h-7v-5h4zM63 46h6v4h7v4h-9v-2h-4zM82 47h6v3h7v4h-9v-4h-4zM109 45h5v4h-5z"/>
+<path fill="#263f52" d="M31 54h7v-4h7v7h-6v5h-8zM49 61h7v6h-8v7h-9v-8h9zM73 60h9v5h-8v10h-6v-8h5zM92 61h9v6h-7v10h-5V65h3zM21 59h8v4h-9z"/>
+<path fill="#58c7d4" d="M35 54h4v3h-4z"/><path fill="#ffeecb" d="M35 54h2v2h-2z"/><path fill="#101e2a" d="M16 58h6v4h-6zM23 65h13v2H23zM34 85h10v2H34zM62 84h12v3H62zM96 84h9v2h-9z"/>
+<path fill="#85a5b5" d="M45 47h2v3h-2zM56 53h3v2h-3zM64 57h2v4h-2zM74 53h3v2h-3zM89 58h5v2h-5zM103 57h3v2h-3zM50 67h3v3h-3zM31 62h3v2h-3zM41 58h2v3h-2z"/>
+</svg>

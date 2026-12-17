@@ -1,0 +1,86 @@
+{
+  "id": "frostmane_snowbeast",
+  "name": "背钟雪兽 · 霜鬃",
+  "subtitle": "风雪盆地 · 冰封礼钟的守望者",
+  "texture_idle": "res://assets/monsters/snow_trail/mon_api_bellback_battle.png",
+  "texture_charge": "res://assets/snow/bellboss/api_charge.png",
+  "texture_broken": "res://assets/monsters/snow_trail/mon_api_bellback_broken.png",
+  "textures": {
+    "idle": "res://assets/monsters/snow_trail/mon_api_bellback_battle.png",
+    "lunge": "res://assets/monsters/snow_trail/mon_api_bellback_lunge.png",
+    "hit": "res://assets/monsters/snow_trail/mon_api_bellback_recoil.png",
+    "broken": "res://assets/monsters/snow_trail/mon_api_bellback_broken.png",
+    "defeat": "res://assets/monsters/snow_trail/mon_api_bellback_downed.png",
+    "release": "res://assets/monsters/snow_trail/mon_api_bellback_recoil.png",
+    "reform": "res://assets/monsters/snow_trail/mon_api_bellback_lunge.png",
+    "charge": "res://assets/snow/bellboss/api_charge.png"
+  },
+  "pixel_size": 0.0142,
+  "max_hp": 20500,
+  "shield": 9,
+  "atk": 186,
+  "spd": 95,
+  "gold": 620,
+  "xp": 550,
+  "phases": [
+    {
+      "phase": 1,
+      "name": "冻钟伏猎",
+      "hp_threshold": 1,
+      "shield": 9,
+      "weaknesses": [
+        "flame",
+        "spark",
+        "slash"
+      ]
+    },
+    {
+      "phase": 2,
+      "name": "冰钟开裂",
+      "hp_threshold": 0.48,
+      "shield": 11,
+      "weaknesses": [
+        "flame",
+        "spark",
+        "star"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "shoulder_rush",
+      "name": "负钟冲撞",
+      "power": 1.39,
+      "target": "single",
+      "vfx": "rock_smash",
+      "melee": true
+    },
+    {
+      "id": "cross_fissure",
+      "name": "踏霜 · 双线裂冰",
+      "power": 1.04,
+      "target": "fissure_pair",
+      "vfx": "tide_wave",
+      "melee": false
+    },
+    {
+      "id": "bell_blizzard",
+      "name": "丧钟 · 白障暴雪",
+      "power": 0.88,
+      "hits": 2,
+      "target": "all",
+      "vfx": "tide_wave",
+      "melee": false,
+      "is_charge": true,
+      "telegraph": "背钟响起两声，冰霜朝它的前爪汇聚。它下次行动会放出全队暴雪；破盾打断，否则用防御减伤。"
+    },
+    {
+      "id": "close_claws",
+      "name": "拨雪利爪",
+      "power": 1.05,
+      "target": "single",
+      "vfx": "claw_slash",
+      "melee": true
+    }
+  ]
+}

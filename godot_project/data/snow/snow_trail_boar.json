@@ -1,0 +1,49 @@
+{
+  "label": "遭遇 · 雪松坡",
+  "monsters": [
+    {
+      "id": "snow_boar_patrol",
+      "name": "霜鬃野猪",
+      "tier": "wild",
+      "texture": "res://assets/monsters/snow_trail/mon_api_frost_boar_battle.png",
+      "patrol_texture": "res://assets/monsters/snow_trail/mon_api_frost_boar_battle.png",
+      "patrol_frames": 1,
+      "pixel_size": 0.026,
+      "hover_amp": 0,
+      "max_hp": 1870,
+      "shield": 5,
+      "atk": 109,
+      "spd": 77,
+      "weaknesses": [
+        "spark",
+        "flame"
+      ],
+      "pattern": "frost_boar_charge",
+      "skills": [
+        {
+          "name": "獠牙上挑",
+          "power": 1.05,
+          "target": "single",
+          "vfx": "claw_slash",
+          "melee": true
+        },
+        {
+          "name": "震雪跺脚",
+          "power": 0.7,
+          "target": "all",
+          "vfx": "rock_smash",
+          "melee": false
+        },
+        {
+          "name": "雪脊冲撞",
+          "power": 1.68,
+          "target": "single",
+          "vfx": "rock_smash",
+          "melee": true
+        }
+      ],
+      "gold": 165,
+      "xp": 135
+    }
+  ]
+}

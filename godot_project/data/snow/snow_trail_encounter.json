@@ -1,0 +1,39 @@
+{
+  "label": "遭遇 · 初雪林道",
+  "monsters": [
+    {
+      "id": "snow_wolf_patrol",
+      "name": "霜鬃狼",
+      "tier": "wild",
+      "texture": "res://assets/monsters/snow_trail/mon_rime_wolf_nano_v2.png",
+      "pixel_size": 0.0235,
+      "hover_amp": 0,
+      "max_hp": 1280,
+      "shield": 3,
+      "atk": 105,
+      "spd": 118,
+      "weaknesses": [
+        "slash",
+        "flame"
+      ],
+      "skills": [
+        {
+          "name": "霜牙掠袭",
+          "power": 1.12,
+          "target": "single",
+          "vfx": "claw_slash",
+          "melee": true
+        },
+        {
+          "name": "卷雪吐息",
+          "power": 0.76,
+          "target": "all",
+          "vfx": "tide_wave",
+          "melee": false
+        }
+      ],
+      "gold": 140,
+      "xp": 110
+    }
+  ]
+}

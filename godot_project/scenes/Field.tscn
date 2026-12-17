@@ -1,0 +1,46 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/scenes/field_builder.gd" id="1_stage"]
+[ext_resource type="Script" path="res://scripts/exploration/party_controller.gd" id="2_party"]
+[ext_resource type="Script" path="res://scripts/core/hd2d_camera_rig.gd" id="3_camera"]
+[ext_resource type="Script" path="res://scripts/scenes/field_ground.gd" id="4_ground"]
+[ext_resource type="Script" path="res://scripts/exploration/interactions.gd" id="5_actions"]
+[ext_resource type="Script" path="res://scripts/scenes/ancient_gate.gd" id="6_gate"]
+[ext_resource type="Script" path="res://scripts/exploration/town_hud.gd" id="7_hud"]
+
+[node name="Field" type="Node3D"]
+script = ExtResource("1_stage")
+
+[node name="Ground" type="Node3D" parent="."]
+script = ExtResource("4_ground")
+
+[node name="AncientGate" type="Node3D" parent="."]
+position = Vector3(35, 6.44, -20.8)
+script = ExtResource("6_gate")
+
+[node name="Party" type="CharacterBody3D" parent="."]
+position = Vector3(-23.5, 3.16, 18.4)
+script = ExtResource("2_party")
+walk_bounds = Rect2(-36.8, -22, 75.8, 43.6)
+
+[node name="CameraRig" type="Node3D" parent="." node_paths=PackedStringArray("target")]
+script = ExtResource("3_camera")
+target = NodePath("../Party")
+default_fov = 24.5
+pitch_degrees = -29.5
+distance = 26.8
+focus_height = 1.80
+focus_margin = 3.2
+near_transition = 3.6
+far_transition = 14.0
+blur_amount = 0.082
+follow_bounds = Rect2(-31.5, -22.8, 65.5, 42.4)
+
+[node name="Interactions" type="Node" parent="."]
+script = ExtResource("5_actions")
+
+[node name="Patrols" type="Node3D" parent="."]
+
+[node name="FieldHUD" type="CanvasLayer" parent="."]
+layer = 2
+script = ExtResource("7_hud")

@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/scenes/tavern_builder.gd" id="1_stage"]
+[ext_resource type="Script" path="res://scripts/exploration/party_controller.gd" id="2_party"]
+[ext_resource type="Script" path="res://scripts/core/hd2d_camera_rig.gd" id="3_camera"]
+[ext_resource type="Script" path="res://scripts/exploration/interactions.gd" id="4_actions"]
+
+[node name="TavernInterior" type="Node3D"]
+script = ExtResource("1_stage")
+
+[node name="Party" type="CharacterBody3D" parent="."]
+position = Vector3(0.45, 0, 0.6)
+script = ExtResource("2_party")
+walk_bounds = Rect2(-8.15, -4.7, 16.3, 10.2)
+
+[node name="CameraRig" type="Node3D" parent="." node_paths=PackedStringArray("target")]
+rotation_degrees = Vector3(0, -21, 0)
+script = ExtResource("3_camera")
+target = NodePath("../Party")
+distance = 18.25
+focus_height = 1.15
+focus_margin = 3.86
+follow_bounds = Rect2(-2.45, -1.45, 5.5, 3.65)
+
+[node name="Interactions" type="Node" parent="."]
+script = ExtResource("4_actions")

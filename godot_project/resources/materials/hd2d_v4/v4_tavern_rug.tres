@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/hd2d_v4/v4_tavern_rug.png" id="1_albedo"]
+[ext_resource type="Texture2D" path="res://assets/textures/hd2d_v4/normals/v4_tavern_rug_normal.png" id="2_normal"]
+
+[resource]
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_albedo")
+metallic_specular = 0.02
+roughness = 0.98
+normal_enabled = true
+normal_scale = 0.40
+normal_texture = ExtResource("2_normal")
+texture_filter = 0

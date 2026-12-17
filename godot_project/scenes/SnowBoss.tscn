@@ -1,0 +1,12 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/Battle.tscn" id="1_battle"]
+[ext_resource type="Script" path="res://scripts/scenes/snow_boss_stage.gd" id="2_snow_stage"]
+[ext_resource type="Script" path="res://scripts/battle/snow_battle_director.gd" id="3_snow_director"]
+
+[node name="SnowBoss" instance=ExtResource("1_battle")]
+script = ExtResource("2_snow_stage")
+
+[node name="Director" parent="." index="4"]
+script = ExtResource("3_snow_director")
+

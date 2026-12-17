@@ -1,0 +1,86 @@
+{
+  "town_npcs": [
+    {
+      "id": "npc_baker",
+      "name": "面包坊老板 · 洛伊",
+      "frames": "res://resources/frames/npc_baker.tres",
+      "has_gift": true,
+      "lines": [
+        "欢迎来到森荫镇！树冠漏下的阳光正暖，刚出炉的蜂蜜黑麦面包还冒着热气呢。",
+        "听说你们四位是从不同算力世界赶来的旅人——路上带上点干粮，东边的荧光林道可不平静！"
+      ],
+      "after_lines": [
+        "蜂蜜黑麦面包还热乎着呢！森林里累了就咬上一口，愿炉火的香气护佑你们一路平安。"
+      ]
+    },
+    {
+      "id": "npc_bard",
+      "name": "旅人吟游诗人 · 艾尔",
+      "frames": "res://resources/frames/npc_bard.tres",
+      "has_gift": true,
+      "lines": [
+        "听见水车和鲁特琴的和声了吗？歌谣里唱过，穿过荧光林道就能看见沉睡在古树遗迹的「苍林鹿神」。",
+        "每当它扬起水晶鹿角汇聚极光时，只有击碎它的护盾才能平息神威。"
+      ],
+      "after_lines": [
+        "想再换一首森荫镇的旅途小调吗？听好了，拨弦起调——"
+      ]
+    },
+    {
+      "id": "npc_blacksmith",
+      "name": "铁匠大叔 · 格雷",
+      "frames": "res://resources/frames/npc_blacksmith.tres",
+      "has_gift": true,
+      "lines": [
+        "铿——锵！7 号姑娘，你这双极光电刃的导电纹路真稀奇，连白龙小姐的星辉长剑我也头一回见！",
+        "对付荧光林道里的苔藓傀儡和守卫枭熊，记得攒够 BP 增幅一口气破盾！"
+      ],
+      "after_lines": [
+        "刃口刚淬过火，寒光正利！进林子尽管大显身手，磨坏了随时回来找大叔修！"
+      ]
+    },
+    {
+      "id": "npc_flower_girl",
+      "name": "采花少女 · 莉莉",
+      "frames": "res://resources/frames/npc_flower_girl.tres",
+      "has_gift": true,
+      "lines": [
+        "哇，蓝头发姐姐的鲸鱼尾巴好可爱！石拱桥下的荷花今天全开啦！",
+        "不过傍晚千万别独自走进林子深处，那里有会伪装成老树桩的拟态怪哦。"
+      ],
+      "after_lines": [
+        "萤火花环亮晶晶的吧？花神会保佑你们在战斗开场时干劲满满的！"
+      ]
+    },
+    {
+      "id": "npc_old_sage",
+      "name": "守林长老 · 奥尔登",
+      "frames": "res://resources/frames/npc_old_sage.tres",
+      "has_gift": true,
+      "lines": [
+        "沿着这条石阶往东走，就是「荧光林道」的入口。林中的圣主「苍林鹿神」正等待试炼者。",
+        "若要先歇脚，北侧挂着金色酒杯招牌的「林间酒馆」随时为旅人亮着壁炉。"
+      ],
+      "after_lines": [
+        "切记老夫托付的古树情报：圣鹿初醒时对【斩击】尤为敏感，急救药也要留在关键时刻。"
+      ]
+    }
+  ],
+  "tavern_npcs": [
+    {
+      "id": "npc_innkeeper",
+      "name": "林间酒馆老板娘 · 玛莎",
+      "frames": "res://resources/frames/npc_innkeeper.tres",
+      "has_gift": false,
+      "lines": [
+        "外头林荫风凉，快进壁炉边烤烤火！四位旅人今天要来四杯冰镇森林苹果酒吗？",
+        "干杯！祝你们在荧光林道和古树遗迹里旗开得胜！"
+      ]
+    }
+  ],
+  "signs": {
+    "town_to_field": "东行 · 荧光林道（前有 8 种林间魔物出没）",
+    "field_to_town": "西返 · 森荫镇",
+    "field_to_boss": "古树遗迹祭坛 · 挑战圣主「苍林鹿神」"
+  }
+}

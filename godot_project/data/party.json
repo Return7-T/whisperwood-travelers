@@ -1,0 +1,261 @@
+{
+  "party": [
+    {
+      "id": "return7",
+      "name": "7号",
+      "title": "极光游侠",
+      "accent_color": "#FF7A2F",
+      "secondary_color": "#2EC5FF",
+      "max_hp": 760,
+      "max_sp": 68,
+      "atk": 132,
+      "mag": 84,
+      "def": 92,
+      "spd": 128,
+      "explore_sheet": "res://assets/characters/return7_explore8.png",
+      "explore_frames": "res://resources/frames/return7_explore8.tres",
+      "battle_sheet": "res://assets/characters/return7_battle8.png",
+      "battle_frames": "res://resources/frames/return7_battle8.tres",
+      "portrait_texture": "res://assets/portraits/portrait_return7.png",
+      "cutin_texture": "res://assets/cutins/cutin_return7.png",
+      "custom_actions": {
+        "tavern_toast": "res://resources/frames/return7_tavern_toast.tres"
+      },
+      "basic_attack": {
+        "name": "瞬斩",
+        "element": "slash",
+        "power": 1.0,
+        "hits": 1,
+        "sp_cost": 0,
+        "sp_recover": 4,
+        "target": "single_enemy",
+        "desc": "单体斩击 · 回复 4 SP"
+      },
+      "skills": [
+        {
+          "id": "cross_slash",
+          "name": "交叉电刃",
+          "element": "slash",
+          "power": 0.95,
+          "hits": 2,
+          "sp_cost": 9,
+          "target": "single_enemy",
+          "vfx": "slash_multi",
+          "desc": "2 段高速斩击，擅长连续破盾"
+        },
+        {
+          "id": "volt_dash",
+          "name": "07 脉冲突袭",
+          "element": "spark",
+          "power": 1.25,
+          "hits": 2,
+          "sp_cost": 12,
+          "target": "single_enemy",
+          "vfx": "lightning_bolt",
+          "desc": "2 段电弧突袭，高破防效率"
+        }
+      ],
+      "ultimate": {
+        "id": "aurora_seven_slash",
+        "name": "07 · 极光连斩",
+        "element": "spark",
+        "power": 1.35,
+        "hits": 4,
+        "target": "all_enemies",
+        "vfx": "ultimate_spark_slash",
+        "desc": "全体 4 段极光电刃连斩 · 无视部分防御"
+      }
+    },
+    {
+      "id": "gpt",
+      "name": "GPT娘",
+      "title": "白龙圣法",
+      "accent_color": "#D9C4FF",
+      "secondary_color": "#FFFFFF",
+      "max_hp": 680,
+      "max_sp": 92,
+      "atk": 96,
+      "mag": 146,
+      "def": 88,
+      "spd": 110,
+      "explore_sheet": "res://assets/characters/gpt_explore8.png",
+      "explore_frames": "res://resources/frames/gpt_explore8.tres",
+      "battle_sheet": "res://assets/characters/gpt_battle8.png",
+      "battle_frames": "res://resources/frames/gpt_battle8.tres",
+      "portrait_texture": "res://assets/portraits/portrait_gpt.png",
+      "cutin_texture": "res://assets/cutins/cutin_gpt.png",
+      "basic_attack": {
+        "name": "星羽裁决",
+        "element": "star",
+        "power": 1.0,
+        "hits": 1,
+        "sp_cost": 0,
+        "sp_recover": 5,
+        "target": "single_enemy",
+        "desc": "单体星光冲击 · 回复 5 SP"
+      },
+      "skills": [
+        {
+          "id": "astra_barrage",
+          "name": "星穹连射",
+          "element": "star",
+          "power": 0.9,
+          "hits": 3,
+          "sp_cost": 14,
+          "target": "single_enemy",
+          "vfx": "star_beam",
+          "desc": "3 段高精星辉射线"
+        },
+        {
+          "id": "dragon_wing_cleave",
+          "name": "白翼裂空",
+          "element": "slash",
+          "power": 1.25,
+          "hits": 2,
+          "sp_cost": 15,
+          "target": "all_enemies",
+          "vfx": "slash_wide",
+          "desc": "全体 2 段龙翼风刃斩击"
+        }
+      ],
+      "ultimate": {
+        "id": "astra_dragon_nova",
+        "name": "Astra · 星穹龙炎",
+        "element": "star",
+        "power": 2.4,
+        "hits": 3,
+        "target": "all_enemies",
+        "vfx": "ultimate_star_nova",
+        "desc": "白龙觉醒 · 全体 3 段超新星星辉洗礼"
+      }
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek娘",
+      "title": "深海潮汐术士",
+      "accent_color": "#3A8DFF",
+      "secondary_color": "#B8E4FF",
+      "max_hp": 640,
+      "max_sp": 96,
+      "atk": 76,
+      "mag": 134,
+      "def": 90,
+      "spd": 102,
+      "explore_sheet": "res://assets/characters/deepseek_explore8.png",
+      "explore_frames": "res://resources/frames/deepseek_explore8.tres",
+      "battle_sheet": "res://assets/characters/deepseek_battle8.png",
+      "battle_frames": "res://resources/frames/deepseek_battle8.tres",
+      "portrait_texture": "res://assets/portraits/portrait_deepseek.png",
+      "cutin_texture": "res://assets/cutins/cutin_deepseek.png",
+      "basic_attack": {
+        "name": "浪沫弹",
+        "element": "tide",
+        "power": 1.0,
+        "hits": 1,
+        "sp_cost": 0,
+        "sp_recover": 5,
+        "target": "single_enemy",
+        "desc": "单体潮汐水弹 · 回复 5 SP"
+      },
+      "skills": [
+        {
+          "id": "abyss_surge",
+          "name": "深渊涌流",
+          "element": "tide",
+          "power": 1.05,
+          "hits": 2,
+          "sp_cost": 11,
+          "target": "all_enemies",
+          "vfx": "tide_wave",
+          "desc": "全体 2 段深海浪潮"
+        },
+        {
+          "id": "whale_blessing",
+          "name": "鲸歌愈合",
+          "element": "heal",
+          "power": 260,
+          "hits": 1,
+          "sp_cost": 14,
+          "target": "all_allies",
+          "vfx": "heal_ring",
+          "desc": "为未倒地的队友回复 HP"
+        }
+      ],
+      "ultimate": {
+        "id": "abyssal_whale_chorus",
+        "name": "深渊鲸鸣 · 潮汐复苏",
+        "element": "heal",
+        "power": 420,
+        "sp_power": 25,
+        "hits": 1,
+        "sp_cost": 0,
+        "target": "downed_ally",
+        "vfx": "ultimate_tide_revive",
+        "desc": "复活一名倒地队友\n恢复 420 HP、25 SP，并清除易伤"
+      }
+    },
+    {
+      "id": "claude",
+      "name": "Claude娘",
+      "title": "秘典魔导学者",
+      "accent_color": "#E58B49",
+      "secondary_color": "#FFF0D6",
+      "max_hp": 620,
+      "max_sp": 100,
+      "atk": 80,
+      "mag": 142,
+      "def": 86,
+      "spd": 118,
+      "explore_sheet": "res://assets/characters/claude_explore8.png",
+      "explore_frames": "res://resources/frames/claude_explore8.tres",
+      "battle_sheet": "res://assets/characters/claude_battle8.png",
+      "battle_frames": "res://resources/frames/claude_battle8.tres",
+      "portrait_texture": "res://assets/portraits/portrait_claude.png",
+      "cutin_texture": "res://assets/cutins/cutin_claude.png",
+      "basic_attack": {
+        "name": "炽页飞弹",
+        "element": "flame",
+        "power": 1.0,
+        "hits": 1,
+        "sp_cost": 0,
+        "sp_recover": 5,
+        "target": "single_enemy",
+        "desc": "单体火焰符文 · 回复 5 SP"
+      },
+      "skills": [
+        {
+          "id": "chrysanthemum_flare",
+          "name": "秋菊烈焰",
+          "element": "flame",
+          "power": 1.1,
+          "hits": 2,
+          "sp_cost": 12,
+          "target": "all_enemies",
+          "vfx": "flame_burst",
+          "desc": "全体 2 段金橘火焰法阵"
+        },
+        {
+          "id": "codex_insight",
+          "name": "秘典启示",
+          "element": "buff",
+          "power": 1.35,
+          "hits": 1,
+          "sp_cost": 12,
+          "target": "all_allies",
+          "vfx": "buff_aura",
+          "desc": "全队物攻/魔攻提升 35%（持续 3 回合）"
+        }
+      ],
+      "ultimate": {
+        "id": "grimoire_solar_seal",
+        "name": "秘典箴言 · 耀斑法阵",
+        "element": "flame",
+        "power": 2.25,
+        "hits": 3,
+        "target": "all_enemies",
+        "vfx": "ultimate_flame_seal",
+        "desc": "全体 3 段炽金星火法阵 + 无视弱点破盾 2 点"
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101b16">
+<title>森语旅人 · Whisperwood Travelers</title>
+<meta name="description" content="和四位旅人一起穿过森荫镇，走进荧光林道，挑战苍林鹿神。一段可以在浏览器里直接玩的 HD-2D 像素冒险。">
+<link rel="icon" href="gem.png">
+<link rel="stylesheet" href="style.css">
+<script defer src="release.js"></script>
+<script defer src="launch.js"></script>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" tabindex="-1" aria-label="森语旅人游戏画面"></canvas>
+<main>
+<header><span><img src="gem.png" alt=""> HD-2D &nbsp; / &nbsp; 试玩版</span>
+<button id="full" aria-label="切换全屏" title="全屏 F"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" fill="none"><path d="M3 9V3H9 M15 3H21V9 M21 15V21H15 M9 21H3V15"/></svg></button></header>
+<section>
+<div class="party" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<h1>森语旅人</h1>
+<div class="english">Whisperwood Travelers</div>
+<div class="rule"><b>✦</b></div>
+<div id="intro">
+<button id="start"><span>▶</span> 开始试玩</button>
+<button id="guide">操作指南</button>
+<p>需使用键盘 &nbsp; · &nbsp; 首次加载约 <span id="size"></span> MB</p>
+</div>
+<div id="loading" hidden role="status"><p id="status">准备启程…</p><progress id="bar" value="0" max="1"></progress><button id="skip" hidden>先进入森荫镇，稍后再加载雪境</button><button id="retry" hidden>重新加载</button></div>
+</section>
+<footer><span><kbd>W A S D</kbd> 移动</span><span><kbd>E</kbd> 交互</span><span><kbd>Shift</kbd> 冲刺</span><span><kbd>F</kbd> 全屏</span></footer>
+</main>
+<dialog id="info">
+<form method="dialog"><button aria-label="关闭">×</button></form>
+<h2>操作指南</h2>
+<p>从森荫镇出发。靠近镇民按 E 交谈，沿北侧山脊前往初雪林道。刷新页面会重置本次旅程。</p>
+<dl>
+<dt>WASD / 方向键</dt><dd>移动</dd>
+<dt>E / Enter</dt><dd>交互、对话</dd>
+<dt>Shift / R</dt><dd>按住冲刺 / 切换跑步</dd>
+<dt>1 / 2 / 5</dt><dd>森荫镇 / 荧光林道 / 酒馆</dd>
+<dt>3 / 4</dt><dd>苍林鹿神 / 野怪演练</dd>
+<dt>H / M / F</dt><dd>提示 / 静音 / 全屏</dd>
+</dl>
+<small>原始角色设定参考 ZipZipPipe（胖次狐），角色三视图参考 <a href="https://github.com/lmy414/ai-chan-sheets" target="_blank" rel="noopener">lmy414 / ai-chan-sheets</a>（<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>），改编为像素角色。中文字体 <a href="OFL.txt" target="_blank" rel="noopener">Noto Sans SC 子集</a>。</small>
+</dialog>
+</body>
+</html>

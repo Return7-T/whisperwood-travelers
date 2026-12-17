@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/scenes/snow_chapel.gd" id="1_stage"]
+[ext_resource type="Script" path="res://scripts/exploration/party_controller.gd" id="2_party"]
+[ext_resource type="Script" path="res://scripts/core/hd2d_camera_rig.gd" id="3_camera"]
+[ext_resource type="Script" path="res://scripts/exploration/interactions.gd" id="4_actions"]
+
+[node name="SnowChapel" type="Node3D"]
+script = ExtResource("1_stage")
+
+[node name="Party" type="CharacterBody3D" parent="."]
+position = Vector3(0, 0, 8.35)
+script = ExtResource("2_party")
+walk_bounds = Rect2(-16.30, -43.30, 32.60, 55.20)
+sprint_allowed = false
+
+[node name="CameraRig" type="Node3D" parent="." node_paths=PackedStringArray("target")]
+script = ExtResource("3_camera")
+target = NodePath("../Party")
+default_fov = 43.8
+pitch_degrees = -23.0
+distance = 19.80
+focus_height = 2.78
+focus_margin = 9.2
+blur_amount = 0.041
+follow_bounds = Rect2(-13.0, -43.8, 26.0, 53.0)
+
+[node name="Interactions" type="Node" parent="."]
+script = ExtResource("4_actions")

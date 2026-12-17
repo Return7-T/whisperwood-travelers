@@ -1,0 +1,11 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/npcs/snow_town/whitehearth_innkeeper.png" id="1_sprite"]
+
+[resource]
+animations = [{
+"frames": [{"duration": 1.0, "texture": ExtResource("1_sprite")}],
+"loop": true,
+"name": &"idle_loop",
+"speed": 1.0
+}]

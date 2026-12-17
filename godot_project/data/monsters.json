@@ -1,0 +1,183 @@
+{
+  "monsters": [
+    {
+      "id": "spore_jelly",
+      "name": "荧光孢子水母",
+      "tier": "wild",
+      "texture": "res://assets/monsters/mon_spore_jelly.png",
+      "pixel_size": 0.0175,
+      "hover_amp": 0.14,
+      "max_hp": 1150,
+      "shield": 3,
+      "atk": 92,
+      "spd": 105,
+      "weaknesses": ["slash", "flame"],
+      "skills": [
+        { "name": "孢子散射", "power": 1.0, "target": "single", "vfx": "spore_hit" },
+        { "name": "荧光脉动", "power": 0.78, "target": "all", "vfx": "spore_wave" }
+      ]
+    },
+    {
+      "id": "thorn_wolf",
+      "name": "荆棘林狼",
+      "tier": "wild",
+      "texture": "res://assets/monsters/mon_thorn_wolf.png",
+      "pixel_size": 0.0175,
+      "hover_amp": 0.0,
+      "max_hp": 1480,
+      "shield": 4,
+      "atk": 116,
+      "spd": 122,
+      "weaknesses": ["flame", "tide"],
+      "skills": [
+        { "name": "蔓刺撕咬", "power": 1.15, "target": "single", "vfx": "claw_slash", "melee": true },
+        { "name": "林啸突袭", "power": 0.9, "target": "all", "vfx": "claw_slash", "melee": true }
+      ]
+    },
+    {
+      "id": "moss_golem",
+      "name": "苔藓遗迹傀儡",
+      "tier": "elite",
+      "texture": "res://assets/monsters/mon_moss_golem.png",
+      "pixel_size": 0.0195,
+      "hover_amp": 0.0,
+      "max_hp": 2650,
+      "shield": 6,
+      "atk": 135,
+      "spd": 76,
+      "weaknesses": ["spark", "star"],
+      "skills": [
+        { "name": "古石重锤", "power": 1.35, "target": "single", "vfx": "rock_smash", "melee": true },
+        { "name": "大地崩震", "power": 0.95, "target": "all", "vfx": "rock_quake", "melee": false }
+      ]
+    },
+    {
+      "id": "mimic_stump",
+      "name": "拟态古桩箱",
+      "tier": "wild",
+      "texture": "res://assets/monsters/mon_mimic_stump.png",
+      "pixel_size": 0.0175,
+      "hover_amp": 0.0,
+      "max_hp": 1620,
+      "shield": 5,
+      "atk": 110,
+      "spd": 96,
+      "weaknesses": ["slash", "flame", "spark"],
+      "skills": [
+        { "name": "木牙咬合", "power": 1.2, "target": "single", "vfx": "claw_slash", "melee": true },
+        { "name": "树胶喷吐", "power": 0.85, "target": "all", "vfx": "spore_wave", "melee": false }
+      ]
+    },
+    {
+      "id": "amber_beetle",
+      "name": "琥珀独角甲虫",
+      "tier": "wild",
+      "texture": "res://assets/monsters/mon_amber_beetle.png",
+      "pixel_size": 0.0175,
+      "hover_amp": 0.0,
+      "max_hp": 1780,
+      "shield": 5,
+      "atk": 124,
+      "spd": 90,
+      "weaknesses": ["tide", "star"],
+      "skills": [
+        { "name": "琥珀冲角", "power": 1.25, "target": "single", "vfx": "rock_smash", "melee": true },
+        { "name": "硬化甲壳", "power": 0.85, "target": "single", "vfx": "spore_hit", "melee": false }
+      ]
+    },
+    {
+      "id": "forest_wisp",
+      "name": "幽灯森灵",
+      "tier": "wild",
+      "texture": "res://assets/monsters/mon_forest_wisp.png",
+      "pixel_size": 0.0175,
+      "hover_amp": 0.18,
+      "max_hp": 1220,
+      "shield": 3,
+      "atk": 108,
+      "spd": 126,
+      "weaknesses": ["tide", "star", "spark"],
+      "skills": [
+        { "name": "幽火飘灯", "power": 1.05, "target": "single", "vfx": "spore_hit" },
+        { "name": "迷林鬼火", "power": 0.82, "target": "all", "vfx": "spore_wave" }
+      ]
+    },
+    {
+      "id": "vine_mantis",
+      "name": "翠叶镰螳",
+      "tier": "wild",
+      "texture": "res://assets/monsters/mon_vine_mantis.png",
+      "pixel_size": 0.0175,
+      "hover_amp": 0.0,
+      "max_hp": 1680,
+      "shield": 4,
+      "atk": 132,
+      "spd": 130,
+      "weaknesses": ["flame", "slash"],
+      "skills": [
+        { "name": "双叶疾镰", "power": 1.25, "target": "single", "vfx": "claw_slash", "melee": true },
+        { "name": "翠刃乱舞", "power": 0.92, "target": "all", "vfx": "claw_slash", "melee": true }
+      ]
+    },
+    {
+      "id": "owl_bear",
+      "name": "苍林守卫枭熊",
+      "tier": "elite",
+      "texture": "res://assets/monsters/mon_owl_bear.png",
+      "pixel_size": 0.0195,
+      "hover_amp": 0.0,
+      "max_hp": 3150,
+      "shield": 7,
+      "atk": 146,
+      "spd": 86,
+      "weaknesses": ["spark", "flame", "star"],
+      "skills": [
+        { "name": "青铜重掌", "power": 1.4, "target": "single", "vfx": "rock_smash", "melee": true },
+        { "name": "森主咆哮", "power": 1.0, "target": "all", "vfx": "rock_quake", "melee": false }
+      ]
+    }
+  ],
+  "boss": {
+    "id": "forest_stag_god",
+    "name": "苍林鹿神",
+    "subtitle": "古树遗迹 · 幻森圣主",
+    "texture_idle": "res://assets/boss/boss_forest_stag_god_idle.png",
+    "texture_charge": "res://assets/boss/boss_forest_stag_god_charge.png",
+    "texture_broken": "res://assets/boss/boss_forest_stag_god_broken.png",
+    "pixel_size": 0.025,
+    "max_hp": 18500,
+    "shield": 10,
+    "atk": 198,
+    "spd": 112,
+    "phases": [
+      {
+        "phase": 1,
+        "name": "圣林苏醒",
+        "hp_threshold": 1.0,
+        "shield": 10,
+        "weaknesses": ["slash", "flame", "star"]
+      },
+      {
+        "phase": 2,
+        "name": "极光鹿鸣",
+        "hp_threshold": 0.55,
+        "shield": 12,
+        "weaknesses": ["spark", "tide", "flame"]
+      }
+    ],
+    "skills": [
+      { "name": "圣角裂空", "power": 1.15, "target": "single", "vfx": "claw_slash", "melee": true, "is_charge": false },
+      { "name": "翠灯星雨", "power": 0.82, "target": "all", "vfx": "spore_wave", "melee": false, "is_charge": false },
+      { "name": "苍林极光 · 圣鹿之怒", "power": 0.87, "hits": 3, "target": "all", "vfx": "aurora_beam", "melee": false, "is_charge": true, "telegraph": "苍林鹿神昂首聚能！水晶鹿角正在凝聚极光——破盾可打断！" },
+      { "name": "荆棘灵盾 · 反击姿态", "power": 0.0, "target": "self", "vfx": "thorn_stance", "melee": false, "is_charge": false, "is_counter_stance": true }
+    ]
+  },
+  "encounters": [
+    { "id": "enc_forest_1", "label": "演练 1 · 苍林枭熊与幽灯森灵", "enemies": ["owl_bear", "forest_wisp"] },
+    { "id": "enc_forest_2", "label": "演练 2 · 荆棘林狼与荧光水母", "enemies": ["thorn_wolf", "spore_jelly"] },
+    { "id": "enc_forest_3", "label": "演练 3 · 苔藓遗迹傀儡", "enemies": ["moss_golem", "spore_jelly"] },
+    { "id": "enc_forest_4", "label": "演练 4 · 拟态古桩箱奇袭", "enemies": ["mimic_stump", "forest_wisp", "spore_jelly"] },
+    { "id": "enc_forest_5", "label": "演练 5 · 翠叶镰螳与琥珀甲虫", "enemies": ["vine_mantis", "amber_beetle"] },
+    { "id": "enc_forest_6", "label": "演练 6 · 密林精英双兽", "enemies": ["owl_bear", "moss_golem"] }
+  ]
+}

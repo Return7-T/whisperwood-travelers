@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/tex_ruin_carved_floor.png" id="1_tex"]
+[ext_resource type="Texture2D" path="res://assets/textures/normals/tex_ruin_carved_floor_normal.png" id="2_norm"]
+
+[resource]
+albedo_texture = ExtResource("1_tex")
+roughness = 0.88
+normal_enabled = true
+normal_scale = 1.00
+normal_texture = ExtResource("2_norm")
+uv1_scale = Vector3(1.0, 1.0, 1.0)
+texture_filter = 0

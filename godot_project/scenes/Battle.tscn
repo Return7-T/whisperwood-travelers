@@ -1,0 +1,87 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" path="res://assets/fonts/WhisperwoodSC.ttf" id="font_sc"]
+
+[ext_resource type="Script" path="res://scripts/scenes/battle_stage.gd" id="1_stage"]
+[ext_resource type="Script" path="res://scripts/core/hd2d_camera_rig.gd" id="2_camera"]
+[ext_resource type="Script" path="res://scripts/battle/battle_hud.gd" id="3_hud"]
+[ext_resource type="Script" path="res://scripts/battle/battle_effects.gd" id="4_effects"]
+[ext_resource type="Script" path="res://scripts/battle/cinematics.gd" id="5_cine"]
+[ext_resource type="Script" path="res://scripts/battle/battle_director.gd" id="6_director"]
+
+[sub_resource type="SystemFont" id="Font_battle"]
+fallbacks = Array[Font]([ExtResource("font_sc")])
+font_names = PackedStringArray("PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC")
+font_weight = 600
+
+[sub_resource type="Theme" id="Battle_theme"]
+default_font = SubResource("Font_battle")
+default_font_size = 23
+Label/colors/font_color = Color(1, 0.96, 0.84, 1)
+Label/colors/font_shadow_color = Color(0, 0, 0, 0.7)
+Label/constants/shadow_offset_y = 2
+
+[node name="Battle" type="Node3D"]
+script = ExtResource("1_stage")
+
+[node name="CameraRig" type="Node3D" parent="."]
+position = Vector3(0, 1.8, 0)
+script = ExtResource("2_camera")
+default_fov = 30.0
+pitch_degrees = -28.0
+distance = 19.0
+focus_margin = 3.2
+blur_amount = 0.095
+near_transition = 3.2
+far_transition = 6.2
+
+[node name="Effects" type="Node3D" parent="."]
+script = ExtResource("4_effects")
+
+[node name="EncounterHUD" type="CanvasLayer" parent="."]
+layer = 4
+script = ExtResource("3_hud")
+
+[node name="Interface" type="Control" parent="EncounterHUD"]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = SubResource("Battle_theme")
+
+[node name="Selector" type="HBoxContainer" parent="EncounterHUD/Interface"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 34.0
+offset_top = -84.0
+offset_right = 246.0
+offset_bottom = -30.0
+grow_vertical = 0
+theme_override_constants/separation = 20
+
+[node name="SwitchOpponent" type="Button" parent="EncounterHUD/Interface/Selector"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(207, 54)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+focus_mode = 0
+text = "F9   切换对手"
+
+[node name="EncounterLabel" type="Label" parent="EncounterHUD/Interface/Selector"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.01, 0.05, 0.06, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 23
+
+[node name="Cinematics" type="CanvasLayer" parent="."]
+layer = 12
+script = ExtResource("5_cine")
+
+[node name="Director" type="Node" parent="."]
+script = ExtResource("6_director")

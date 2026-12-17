@@ -1,0 +1,40 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/scenes/snow_trail_builder.gd" id="1_stage"]
+[ext_resource type="Script" path="res://scripts/exploration/party_controller.gd" id="2_party"]
+[ext_resource type="Script" path="res://scripts/core/hd2d_camera_rig.gd" id="3_camera"]
+[ext_resource type="Script" path="res://scripts/scenes/snow_trail_ground.gd" id="4_ground"]
+[ext_resource type="Script" path="res://scripts/exploration/interactions.gd" id="5_actions"]
+[ext_resource type="Script" path="res://scripts/exploration/snow_trail_hud.gd" id="6_hud"]
+
+[node name="SnowTrail" type="Node3D"]
+script = ExtResource("1_stage")
+
+[node name="Ground" type="Node3D" parent="."]
+script = ExtResource("4_ground")
+
+[node name="Party" type="CharacterBody3D" parent="."]
+position = Vector3(-2.25, 0.0, 12.0)
+script = ExtResource("2_party")
+walk_bounds = Rect2(-14.0, -29.8, 29.0, 45.0)
+
+[node name="CameraRig" type="Node3D" parent="." node_paths=PackedStringArray("target")]
+script = ExtResource("3_camera")
+target = NodePath("../Party")
+default_fov = 28.8
+pitch_degrees = -30.0
+distance = 24.8
+focus_height = 1.50
+focus_margin = 3.65
+near_transition = 4.1
+far_transition = 10.5
+blur_amount = 0.078
+follow_bounds = Rect2(-9.6, -26.0, 20.0, 38.8)
+
+[node name="Interactions" type="Node" parent="."]
+script = ExtResource("5_actions")
+
+[node name="Patrols" type="Node3D" parent="."]
+
+[node name="SnowHUD" type="CanvasLayer" parent="."]
+script = ExtResource("6_hud")

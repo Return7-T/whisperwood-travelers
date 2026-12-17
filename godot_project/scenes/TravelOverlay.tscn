@@ -1,0 +1,64 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" path="res://assets/fonts/WhisperwoodSC.ttf" id="font_sc"]
+
+[ext_resource type="Script" path="res://scripts/core/game_audio_mute.gd" id="1_mute"]
+
+[sub_resource type="StyleBoxFlat" id="Style_hint"]
+content_margin_left = 20.0
+content_margin_top = 10.0
+content_margin_right = 20.0
+content_margin_bottom = 10.0
+bg_color = Color(0.038, 0.067, 0.074, 0.86)
+border_width_left = 3
+border_color = Color(0.93, 0.74, 0.41, 1)
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+shadow_color = Color(0, 0, 0, 0.27)
+shadow_size = 5
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="SystemFont" id="Font_hint"]
+fallbacks = Array[Font]([ExtResource("font_sc")])
+font_names = PackedStringArray("PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC")
+font_weight = 500
+
+[node name="TravelOverlay" type="CanvasLayer"]
+layer = 100
+
+[node name="Hints" type="PanelContainer" parent="."]
+offset_left = 32.0
+offset_top = 28.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Style_hint")
+
+[node name="Keys" type="RichTextLabel" parent="Hints"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/default_color = Color(1, 0.96, 0.84, 1)
+theme_override_fonts/normal_font = SubResource("Font_hint")
+theme_override_font_sizes/normal_font_size = 23
+bbcode_enabled = true
+text = "[color=#ffcb73]WASD[/color] 移动     [color=#ffcb73]Shift/R[/color] 冲刺     [color=#ffcb73]T[/color] 昼夜天气     [color=#ffcb73]1[/color] 森荫镇     [color=#ffcb73]2[/color] 荧光林道     [color=#ffcb73]3[/color] 苍林鹿神     [color=#ffcb73]4[/color] 野怪演练     [color=#ffcb73]5[/color] 林间酒馆     [color=#ffcb73]F9[/color] 轮换对手     [color=#ffcb73]H[/color] 提示"
+fit_content = true
+scroll_active = false
+autowrap_mode = 0
+
+[node name="GameAudioMute" type="Button" parent="."]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -64.0
+offset_right = 66.0
+offset_bottom = -18.0
+script = ExtResource("1_mute")
+
+[node name="Curtain" type="ColorRect" parent="."]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.015, 0.028, 0.05, 1)
